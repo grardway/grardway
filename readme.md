@@ -1,7 +1,7 @@
-div align="center">
+<div align="center">
      
 <img src="https://file.garden/awiWcBlaU28TqEvQ/IMG_0600.gif" 
-     width="400" 
+     width="300" 
      height="200" />
 
   <br>
@@ -10,7 +10,7 @@ div align="center">
 I interact with everyone<br>
   no dni except -14 
 
-  <b> ݁ᛪ༙ </b>
+  <b> ݁ᛪ༙ 𝄃𝄃𝄂𝄂𝄀𝄁𝄃𝄂𝄂𝄃</b>
   
 
 sign my <a href="https://gag.atabook.org">atabook</a> if you want </br>
