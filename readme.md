@@ -11,6 +11,8 @@
 
 I interact with everyone<br>
   no dni except -14 
+
+  <b> ݁ᛪ༙ </b>
   
 
 sign my <a href="https://gag.atabook.org">atabook</a> if you want </br>
