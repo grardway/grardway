@@ -9,4 +9,4 @@
 <b>ndni</b> except -14<br>
 🏥 → <a href="https://gag.atabook.org">新book</a></br>
 
-<img src="https://file.garden/awiWcBlaU28TqEvQ/DECOR/IMG_0580.gif" /> ![](https://komarev.com/ghpvc/?username=fujoshis&color=2e2e28&label=┈┈)
+<img src="https://file.garden/awiWcBlaU28TqEvQ/DECOR/IMG_0580.gif" width="20" height="20" /> ![](https://komarev.com/ghpvc/?username=fujoshis&color=2e2e28&label=┈┈)
