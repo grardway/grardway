@@ -5,7 +5,7 @@
      height="200" />
   <br>
   
-  <b> (＾་།＾)݁ᛪ༙ Aྀིn</b>gel 17  
+  <b> (＾་།＾)݁ᛪ༙ Aྀn</b>gel 17  
 <b>ndni</b> except -14<br>
 🏥 → <a href="https://gag.atabook.org">新book</a></br>
 
