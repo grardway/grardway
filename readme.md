@@ -7,17 +7,13 @@
      height="200" />
 
   <br>
-  <b> 𖦏 angel </b> 7teen
+  <b> (＾་།＾) angel </b> 17
 
 I interact with everyone<br>
   no dni except -14 
   
 
-  <br>
-infatuated with <a href="https://www.personality-database.com/profile/10554/kevin-khatchadourian-we-need-to-talk-about-kevin-mbti-personality-type">kevin</a>, he's my entire world 
-  
-don't one up me on liking him ever (smile) <br>
-sign my <a href="https://khatchadourian.atabook.org">atabook</a> if you want </br>
+sign my <a href="https://gag.atabook.org">atabook</a> if you want </br>
 
 
 
