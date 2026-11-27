@@ -7,9 +7,9 @@
      height="200" />
 
   <br>
-  <b> 𖦏 lychee </b> 7teen
+  <b> 𖦏 angel </b> 7teen
 
-problematic & anti-hara <br>
+I interact with everyone<br>
   no dni except -14 
   
 
