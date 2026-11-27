@@ -7,14 +7,9 @@
   <br>
   <b> (＾་།＾) angel </b> 17
 
-I interact with everyone<br>
-  no dni except -14 
+ndni except -14<br>
+<a href="https://rentry.co/xboyherox">rentry</a> <a href="https://gag.atabook.org">新book</a></br>
 
   <b> ݁ᛪ༙ 𝄃𝄃𝄂𝄂𝄀𝄁𝄃𝄂𝄂𝄃</b>
-  
-
-sign my <a href="https://gag.atabook.org">atabook</a> if you want </br>
-
-
 
   ![](https://komarev.com/ghpvc/?username=fujoshis&color=2e2e28&label=જ⁀➴󠀠󠀠󠀠ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ)
