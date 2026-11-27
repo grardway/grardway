@@ -1,8 +1,6 @@
-<div align="center">
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cossette+Texte&duration=2000&pause=600&color=EEEEEE&center=true&width=435&lines=i+used+to+think+I+knew.;now+I'm+not+so+sure.." alt="Typing SVG" /></a>
+div align="center">
      
-<img src="https://files.catbox.moe/gggnm5.webp" 
+<img src="https://file.garden/awiWcBlaU28TqEvQ/IMG_0600.gif" 
      width="400" 
      height="200" />
 
